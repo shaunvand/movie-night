@@ -1,0 +1,16 @@
+# your settings, library and data
+config.json
+library.json
+state/
+media/
+build/
+
+# secrets and leftovers
+*.env
+*.key
+*token*.txt
+*.ipk
+*.wgt
+__pycache__/
+.pytest_cache/
+*.pyc

@@ -1,0 +1,13 @@
+{
+  "port": 8743,
+  "library": "library.json",
+  "media_dir": "",
+  "browse_all": true,
+  "lg_host": "192.168.1.50",
+  "lg_mac": "aa:bb:cc:dd:ee:ff",
+  "samsung_host": "192.168.1.51",
+  "samsung_profile": "",
+  "profiles": {},
+  "app_id": "com.example.movienight",
+  "voice_token": ""
+}

@@ -1,0 +1,14 @@
+{
+  "tt1254207": {
+    "kind": "movie", "title": "Big Buck Bunny", "year": 2008, "mins": 10, "genres": "animation,comedy,short",
+    "file": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  "tt1727587": {
+    "kind": "movie", "title": "Sintel", "year": 2010, "mins": 15, "genres": "animation,short,fantasy",
+    "file": "https://archive.org/download/Sintel/sintel-2048-stereo_512kb.mp4"
+  },
+  "tt2285752": {
+    "kind": "movie", "title": "Tears of Steel", "year": 2012, "mins": 12, "genres": "sci-fi,short",
+    "file": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
+  }
+}
